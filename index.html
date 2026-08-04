@@ -23,19 +23,29 @@
   <!-- Hero -->
   <header id="hero" class="hero">
     <div class="hero-content">
-      <!-- Name is intentionally bold and large; font size controlled in styles.css by .hero-name -->
       <h1 class="hero-name"><strong>ANJANA<br>SUNIL</strong></h1>
+      <p class="hero-sub">4th-year B.TECH • Electronics & Communication Engineering</p>
     </div>
-    <!-- Hero image (external) -->
-    <img src="https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/j6zaxzuq6geyefn7bdtl" alt="Anjana Sunil profile" class="hero-image" loading="lazy">
+
+    <!-- Profile image (raw GitHub URL) -->
+    <div class="hero-image-wrap">
+      <img
+        id="profile-img"
+        src="https://raw.githubusercontent.com/anjanasuniltcr-ctrl/anjana-/main/Ammu.jpeg"
+        alt="Anjana Sunil profile"
+        class="hero-image"
+        loading="lazy"
+      >
+      <p class="muted small"><a id="raw-img-link" href="https://raw.githubusercontent.com/anjanasuniltcr-ctrl/anjana-/main/Ammu.jpeg" target="_blank" rel="noopener">Open profile image (raw)</a></p>
+    </div>
   </header>
 
   <!-- Who I am -->
   <section id="about" class="section about">
     <div class="container">
       <h2>Who I am</h2>
-      <p class="lead">HELLO, I'M <strong>ANJANA SUNIL</strong></p>
-      <p class="lead">I'm a <strong>4th-year B.TECH student at Vidya Academy of Science and Technology</strong></p>
+      <p class="lead"><strong>HELLO, I'M ANJANA SUNIL</strong></p>
+      <p class="lead"><strong>I'm a 4th-year B.TECH student at Vidya Academy of Science and Technology</strong></p>
 
       <div class="about-grid">
         <div class="about-left">
@@ -59,18 +69,20 @@
     <div class="container">
       <h2>Experience</h2>
       <div class="timeline">
+
         <div class="timeline-item">
-          <h3>Internship — <strong>GEC Thrissur (CPS)</strong></h3>
+          <h3><strong>Internship — GEC Thrissur (CPS)</strong></h3>
           <p class="muted"><strong>Jun - Jul 2025</strong></p>
           <p>Successfully completed <strong>CPS Internship 2025</strong> — focused on emerging technologies in space systems.</p>
           <p><strong>Practical skills:</strong> PCB design and circuit routing using <strong>EasyEDA</strong>, through-hole soldering &amp; <strong>SMD soldering</strong>, and solving real-world hardware problem statements. Passionate about electronics, embedded systems, and space-tech innovation.</p>
         </div>
 
         <div class="timeline-item">
-          <h3>Internship — <strong>Infosys (Project)</strong></h3>
+          <h3><strong>Internship — Infosys (Project)</strong></h3>
           <p class="muted"><strong>Feb - Apr 2026</strong></p>
           <p>This project provided hands-on experience in <strong>web development</strong> and <strong>database management</strong>. Gained practical skills working on real-world applications, collaborating with cross-functional teams, and following software development best practices.</p>
         </div>
+
       </div>
     </div>
   </section>
@@ -79,6 +91,7 @@
   <section id="projects" class="section projects">
     <div class="container">
       <h2>Projects</h2>
+
       <div class="project-list">
         <article class="project">
           <h3><strong>LoRa-Based Environmental Monitoring System</strong></h3>
