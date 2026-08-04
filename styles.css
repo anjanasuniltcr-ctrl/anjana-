@@ -21,7 +21,8 @@ body{background:linear-gradient(180deg,#071023 0%, #07162a 100%);color:#e6eef8;l
 .hero-content{z-index:2;text-align:left}
 .hero-name{font-size:clamp(48px,12vw,160px);line-height:0.9;margin:0;font-weight:800;letter-spacing:2px;color:#fff}
 .hero-sub{color:var(--muted);margin-top:8px}
-.hero-image{position:absolute;right:8%;bottom:6%;width:260px;height:260px;border-radius:50%;border:8px solid rgba(255,255,255,0.06);object-fit:cover;z-index:3;transform:translateY(10%)}
+/* Removed circular crop: make hero image rectangular */
+.hero-image{position:absolute;right:8%;bottom:6%;width:260px;height:260px;border-radius:0;border:0;object-fit:cover;z-index:3;transform:translateY(10%)}
 
 .section{padding:100px 0}
 .section h2{font-size:28px;margin:0 0 10px}
