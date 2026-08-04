@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Anjana Sunil — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <a href="#hero" class="logo">ANJANA</a>
+    <ul class="nav-links">
+      <li><a href="#about">Who I Am</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#get-in-touch" class="cta">Get in Touch</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  </nav>
+
+  <!-- 1st page: full-length name with overlapping image -->
+  <header id="hero" class="hero">
+    <div class="hero-content">
+      <h1 class="hero-name">ANJANA<br>SUNIL</h1>
+    </div>
+    <img src="assets/profile.svg" alt="Anjana Sunil profile" class="hero-image">
+  </header>
+
+  <!-- 2nd page: Who I Am -->
+  <section id="about" class="section about">
+    <div class="container">
+      <h2>Who I am</h2>
+      <p class="lead">HELLO, I'M ANJANA SUNIL</p>
+      <p class="lead">I'm a 4th-year B.TECH student at Vidya Academy of Science and Technology</p>
+      <div class="about-grid">
+        <div class="about-left">
+          <p>About: Electronics and Communication Engineering student passionate about embedded systems, IoT, robotics, and AI-based solutions. I design and build innovative hardware-software projects and am looking for opportunities to learn, collaborate, and develop impactful technologies.</p>
+          <p>Projects completed: <strong id="project-count">2</strong></p>
+          <p>IEEE Workshops: <strong id="ieee-count">1</strong></p>
+        </div>
+        <div class="about-right">
+          <p>Links</p>
+          <ul class="links">
+            <li><a id="github-link" href="https://github.com/anjanasuniltcr-ctrl" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a id="linkedin-link" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3rd page: Experience -->
+  <section id="experience" class="section experience">
+    <div class="container">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>Internship — GEC Thrissur (CPS)</h3>
+          <p class="muted">Jun - Jul 2025</p>
+          <p>Successfully completed CPS Internship 2025 - focused on emerging technologies in space systems.</p>
+          <p>Practical skills in PCB design and circuit routing using EasyEDA, through-hole soldering &amp; SMD soldering, and solving real-world hardware problem statements. Passionate about electronics, embedded systems, and space-tech innovation.</p>
+        </div>
+        <!-- Add more experiences here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 4th page: Projects + Skills -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="project-list">
+        <article class="project">
+          <h3>Project One</h3>
+          <p>Short description of project one. Tech: React, CSS, Node.</p>
+          <a href="#" class="btn">View</a>
+        </article>
+        <article class="project">
+          <h3>Project Two</h3>
+          <p>Short description of project two. Tech: HTML, JS, Figma.</p>
+          <a href="#" class="btn">View</a>
+        </article>
+      </div>
+
+      <h3>Personal Skills</h3>
+      <div class="skills-grid">
+        <div>
+          <h4>Technical</h4>
+          <ul>
+            <li>HTML / CSS / JS</li>
+            <li>React</li>
+            <li>Responsive Design</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Leadership</h4>
+          <ul>
+            <li>Team collaboration</li>
+            <li>Project planning</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Design</h4>
+          <ul>
+            <li>UI/UX basics</li>
+            <li>Figma</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5th page: Certificates -->
+  <section id="certificates" class="section certificates">
+    <div class="container">
+      <h2>Certificates</h2>
+      <ul class="cert-list">
+        <li>Certificate 1 — Issuer</li>
+        <li>Certificate 2 — Issuer</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6th page: Contact Info -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2>Contact Info</h2>
+      <p>Email: <a href="mailto:anjana@example.com">anjana@example.com</a></p>
+      <p>Phone: +91 99999 99999</p>
+      <p>Location: Kerala, India</p>
+    </div>
+  </section>
+
+  <!-- Last page: Get in touch (form) -->
+  <section id="get-in-touch" class="section get-in-touch">
+    <div class="container">
+      <h2>Get in touch</h2>
+      <form id="contact-form">
+        <label>
+          Your name
+          <input type="text" name="name" required>
+        </label>
+        <label>
+          Your email
+          <input type="email" name="email" required>
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button type="submit" class="btn primary">Send message</button>
+      </form>
+      <p id="form-msg" class="muted"></p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Anjana Sunil</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
