@@ -4,8 +4,8 @@ document.addEventListener('DOMContentLoaded',()=>{
   document.getElementById('year').textContent = new Date().getFullYear();
 
   // example counts — edit in HTML or here
-  const projectCount = 8;
-  const ieeeCount = 2;
+  const projectCount = 2;
+  const ieeeCount = 1;
   document.getElementById('project-count').textContent = projectCount;
   document.getElementById('ieee-count').textContent = ieeeCount;
 
