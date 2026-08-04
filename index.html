@@ -14,10 +14,8 @@
       <li><a href="#experience">Experience</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#skills">Skills</a></li>
-      <li><a href="#certificates">Certificates</a></li>
       <li><a href="#contact">Contact</a></li>
       <li><a href="#get-in-touch" class="cta">Get in Touch</a></li>
-      <li><a href="joke-generator.html">Jokes</a></li>
     </ul>
     <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
   </nav>
@@ -25,8 +23,7 @@
   <!-- 1st page: full-length name with overlapping image -->
   <header id="hero" class="hero">
     <div class="hero-content">
-      <h1 class="hero-name">ANJANA<br>SUNIL</h1>
-      <p class="hero-sub">Front-End Developer • Designer • Learner</p>
+      <h1 class="hero-name"><strong>ANJANA<br>SUNIL</strong></h1>
     </div>
     <img src="assets/profile.svg" alt="Anjana Sunil profile" class="hero-image">
   </header>
@@ -35,12 +32,13 @@
   <section id="about" class="section about">
     <div class="container">
       <h2>Who I am</h2>
-      <p class="lead">Hello, I'm Anjana Sunil — a developer who loves building beautiful, usable web experiences.</p>
+      <p class="lead">HELLO, I'M <strong>ANJANA SUNIL</strong></p>
+      <p class="lead">I'm a 4th-year B.TECH student at <strong>Vidya Academy of Science and Technology</strong></p>
       <div class="about-grid">
         <div class="about-left">
-          <p>About: I focus on front-end development, UI/UX design and interactive web interfaces. I enjoy solving problems and collaborating with teams.</p>
-          <p>Projects completed: <strong id="project-count">8</strong></p>
-          <p>IEEE Workshops: <strong id="ieee-count">2</strong></p>
+          <p><strong>About:</strong> <strong>Electronics and Communication Engineering</strong> student passionate about <strong>embedded systems</strong>, <strong>IoT</strong>, <strong>robotics</strong>, and <strong>AI-based solutions</strong>. I design and build innovative hardware-software projects and am looking for opportunities to learn, collaborate, and develop impactful technologies.</p>
+          <p>Projects completed: <strong id="project-count">2</strong></p>
+          <p>IEEE Workshops: <strong id="ieee-count">1</strong></p>
         </div>
         <div class="about-right">
           <p>Links</p>
@@ -59,11 +57,18 @@
       <h2>Experience</h2>
       <div class="timeline">
         <div class="timeline-item">
-          <h3>Internship — Company Name</h3>
-          <p class="muted">Jun 2024 — Aug 2024</p>
-          <p>Worked on front-end features, improved UI performance and built reusable components.</p>
+          <h3>Internship — <strong>GEC Thrissur (CPS)</strong></h3>
+          <p class="muted">Jun - Jul 2025</p>
+          <p>Successfully completed <strong>CPS Internship 2025</strong> — focused on emerging technologies in space systems.</p>
+          <p><strong>Practical skills:</strong> PCB design and circuit routing using <strong>EasyEDA</strong>, through-hole soldering &amp; <strong>SMD soldering</strong>, and solving real-world hardware problem statements. Passionate about electronics, embedded systems, and space-tech innovation.</p>
         </div>
-        <!-- Add more experiences here -->
+
+        <div class="timeline-item">
+          <h3>Internship — <strong>Infosys (Project)</strong></h3>
+          <p class="muted">Feb - Apr 2026</p>
+          <p>This project provided hands-on experience in <strong>web development</strong> and <strong>database management</strong>. Gained practical skills working on real-world applications, collaborating with cross-functional teams, and following software development best practices.</p>
+        </div>
+
       </div>
     </div>
   </section>
@@ -74,25 +79,26 @@
       <h2>Projects</h2>
       <div class="project-list">
         <article class="project">
-          <h3>Project One</h3>
-          <p>Short description of project one. Tech: React, CSS, Node.</p>
-          <a href="#" class="btn">View</a>
+          <h3><strong>LoRa-Based Environmental Monitoring System</strong></h3>
+          <p>Developed a low-power wireless monitoring system using ESP32, LoRa communication, and environmental sensors (temperature, humidity, air quality) to collect and transmit real-time data over long distances. Implemented <strong>remote monitoring</strong>, <strong>data logging</strong>, and <strong>alert generation</strong> for efficient environmental management.</p>
+          <p><strong>Tech:</strong> ESP32, LoRa, Sensors, MQTT, EasyEDA</p>
         </article>
+
         <article class="project">
-          <h3>Project Two</h3>
-          <p>Short description of project two. Tech: HTML, JS, Figma.</p>
-          <a href="#" class="btn">View</a>
+          <h3><strong>AI-Based Autonomous Battery Fault Recovery and Energy Management System for Electric Vehicles</strong></h3>
+          <p>Developing an AI-powered EV battery management system using machine learning, battery sensors, and energy optimization algorithms to detect faults, predict battery health, and enable autonomous recovery through fault isolation, cell balancing, and intelligent energy distribution for improved safety, efficiency, and battery life.</p>
+          <p><strong>Tech:</strong> ML, Python, Battery Sensors, Embedded Systems</p>
         </article>
       </div>
 
       <h3>Personal Skills</h3>
-      <div class="skills-grid">
+      <div id="skills" class="skills-grid">
         <div>
           <h4>Technical</h4>
           <ul>
-            <li>HTML / CSS / JS</li>
-            <li>React</li>
-            <li>Responsive Design</li>
+            <li>C, Embedded C, C++</li>
+            <li>Microcontrollers (ESP32, AVR)</li>
+            <li>PCB design, EasyEDA, Firmware development</li>
           </ul>
         </div>
         <div>
@@ -105,30 +111,19 @@
         <div>
           <h4>Design</h4>
           <ul>
-            <li>UI/UX basics</li>
-            <li>Figma</li>
+            <li>PCB design and layout</li>
+            <li>Through-hole &amp; SMD soldering</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 5th page: Certificates -->
-  <section id="certificates" class="section certificates">
-    <div class="container">
-      <h2>Certificates</h2>
-      <ul class="cert-list">
-        <li>Certificate 1 — Issuer</li>
-        <li>Certificate 2 — Issuer</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- 6th page: Contact Info -->
+  <!-- Contact Info -->
   <section id="contact" class="section contact">
     <div class="container">
       <h2>Contact Info</h2>
-      <p>Email: <a href="mailto:anjana@example.com">anjana@example.com</a></p>
+      <p>Email: <a href="mailto:anjanasuniltcr@gmail.com">anjanasuniltcr@gmail.com</a></p>
       <p>Phone: +91 99999 99999</p>
       <p>Location: Kerala, India</p>
     </div>
@@ -158,7 +153,7 @@
   </section>
 
   <footer class="site-footer">
-    <p>&copy; <span id="year"></span> Anjana Sunil</p>
+    <p>&copy; <span id="year"></span> <strong>Anjana Sunil</strong></p>
   </footer>
 
   <script src="script.js"></script>
